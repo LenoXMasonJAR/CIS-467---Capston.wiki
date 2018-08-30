@@ -4,5 +4,8 @@
 
 Initial meeting with Spectrum Health to go over introductions and when we want to meet in person to go over project specifics.
 
+8/30/2018 (0 hours)
+Received confirmation for our initial meeting with Spectrum will be Tuesday September 4th @ 3:00PM.
+
 
 
