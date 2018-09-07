@@ -6,3 +6,6 @@ Met with the Spectrum Team and a stakeholder to discuss more details about the p
 
 9/5/18 (100 Min)
 Watched Android Development Tutorials on YouTube.
+
+9/6/18 (90 Min)
+Watched Android Development Tutorials on YouTube.
