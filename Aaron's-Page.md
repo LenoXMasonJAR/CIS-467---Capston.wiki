@@ -9,3 +9,9 @@ Watched Android Development Tutorials on YouTube.
 
 9/6/18 (90 Min)
 Watched Android Development Tutorials on YouTube.
+
+9/7/18 (140 Min)
+Watched Android Development Tutorials on YouTube.
+
+9/9/18 (60 Min)
+Watched Android Development Tutorials on YouTube.
