@@ -12,5 +12,11 @@ Received confirmation for our initial meeting with Spectrum will be Tuesday Sept
 
 Had initial meeting with spectrum team and stakeholders to go over the project and proof of concept.
 
+9/7/2018 (1 hour)
 
+Refreshed my knowledge on Xcode and swift programming for iOS.
+
+9/8/2018 (1 hour)
+
+Refreshed my knowledge on Android Studio for android app development.
 
