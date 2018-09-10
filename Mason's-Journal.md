@@ -20,3 +20,7 @@ Refreshed my knowledge on Xcode and swift programming for iOS.
 
 Refreshed my knowledge on Android Studio for android app development.
 
+9/10/2018 (2 hours)
+
+Watched Xcode iOS app development videos on Youtube to further my knowledge of iOS development.
+
