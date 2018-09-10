@@ -15,3 +15,6 @@ Watched Android Development Tutorials on YouTube.
 
 9/9/18 (60 Min)
 Watched Android Development Tutorials on YouTube.
+
+9/10/18 (30 Min)
+Watched Swift Programming Tutorials on YouTube.
