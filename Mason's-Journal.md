@@ -22,5 +22,11 @@ Refreshed my knowledge on Android Studio for android app development.
 
 9/10/2018 (2 hours)
 
-Watched Xcode iOS app development videos on Youtube to further my knowledge of iOS development.
+Watched Xcode iOS app development videos on Youtube to further my knowledge of iOS development. Also had a touch-base meeting with spectrum to cover our logins for Azure and Visual Studio. Still yet to get access to any repos, codebases, or pipelines. That is soon to come either tomorrow or Thursday.
+
+9/11/2018 (1.5 hours)
+
+Meeting with Spectrum to go over Xcode crash course with group.
+
+
 
