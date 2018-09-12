@@ -24,3 +24,6 @@ Watched Stanford Lecture 1 on IOS development.
 
 9/11/18 (10 Min)
 Attended a very brief phone meeting with one of the members of the Spectrum Development Team. Mason asked about getting more details about the project and the code. Spectrum informed us that they were under the assumption that Vincenzo had already given us some code which isn't the case. Therefore there wasn't much to go over and now we are just waiting on Vincenzo to give us more details.
+
+9/12/18 (80 Min)
+Watched Stanford Android Dev. Lecture 1
