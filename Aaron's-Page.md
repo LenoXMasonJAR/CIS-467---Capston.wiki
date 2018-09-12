@@ -27,3 +27,6 @@ Attended a very brief phone meeting with one of the members of the Spectrum Deve
 
 9/12/18 (80 Min)
 Watched Stanford Android Dev. Lecture 1
+
+9/12/18 (80 Min)
+Watched Stanford Lecture 1 on IOS development.
