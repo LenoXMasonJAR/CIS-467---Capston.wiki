@@ -26,10 +26,13 @@ Watched Stanford Lecture 1 on IOS development.
 Attended a very brief phone meeting with one of the members of the Spectrum Development Team. Mason asked about getting more details about the project and the code. Spectrum informed us that they were under the assumption that Vincenzo had already given us some code which isn't the case. Therefore there wasn't much to go over and now we are just waiting on Vincenzo to give us more details.
 
 9/12/18 (80 Min)
-Watched Stanford Android Dev. Lecture 1
+Watched Stanford Android Dev. Lecture 1.
 
 9/12/18 (80 Min)
 Watched Stanford Lecture 2 on IOS development.
 
-9/12/18 (60)
+9/12/18 (60 Min)
 Attended Android bootcamp presented by Vincenzo. We all tried to finally correctly setup our Azure accounts so that we can finally get the startup code from Spectrum. But we some are still aren't seeing any of the code in our Azure accounts so, Vincenzo will be getting in contact with Azure to solve the problem.
+
+9/13/18 (80 Min)
+Watched Stanford Android Dev. Lecture 2.
