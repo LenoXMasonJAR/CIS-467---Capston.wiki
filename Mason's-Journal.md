@@ -24,9 +24,13 @@ Refreshed my knowledge on Android Studio for android app development.
 
 Watched Xcode iOS app development videos on Youtube to further my knowledge of iOS development. Also had a touch-base meeting with spectrum to cover our logins for Azure and Visual Studio. Still yet to get access to any repos, codebases, or pipelines. That is soon to come either tomorrow or Thursday.
 
-9/11/2018 (1.5 hours)
+9/12/2018 (1.5 hours)
 
-Meeting with Spectrum to go over Xcode crash course with group.
+Meeting with Spectrum to go over Android crash course with group.
+
+9/13/2018 (1.5 hours)
+
+Meeting with Spectrum to go over Xcode crach course with group. We also talked about our code bases and Azure DevOps which will house all of our code, pipelines, and sprint information.
 
 
 
