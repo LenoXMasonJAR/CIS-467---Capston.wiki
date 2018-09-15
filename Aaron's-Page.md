@@ -36,3 +36,9 @@ Attended Android bootcamp presented by Vincenzo. We all tried to finally correct
 
 9/13/18 (80 Min)
 Watched Stanford Android Dev. Lecture 2.
+
+9/14/18 (90 Min)
+Watched Stanford Android Dev. Lecture 3.
+
+9/14/18 (90 Min)
+Watched Stanford IOS Dev. Lecture 3.
