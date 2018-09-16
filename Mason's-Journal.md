@@ -28,9 +28,17 @@ Watched Xcode iOS app development videos on Youtube to further my knowledge of i
 
 Meeting with Spectrum to go over Android crash course with group.
 
-9/13/2018 (1.5 hours)
+9/15/2018 (1.5 hours)
 
-Meeting with Spectrum to go over Xcode crach course with group. We also talked about our code bases and Azure DevOps which will house all of our code, pipelines, and sprint information.
+Worked on our feasibility report.
+
+9/16/2018 (2 hours)
+
+Had a skype call with my team members and worked on completing what we could of the feasibility report.
+
+9/18/2018 (2 hours)
+
+Meeting with Spectrum to go over Xcode crash course with group. We also talked about our code bases and Azure DevOps which will house all of our code, pipelines, and sprint information. We also got specifics to finish up our feasibility report.
 
 
 
