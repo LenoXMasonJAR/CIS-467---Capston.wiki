@@ -45,3 +45,6 @@ Watched Stanford IOS Dev. Lecture 3.
 
 9/15/18 (4.5) Hours
 I watched all the tutorials provided by Spectrum and read the overview several times. I tried to organize all the material we had and tried to write a very rough draft for the Feasibility Study and form questions that we needed answered in order to complete it.
+
+9/16/18 (1 hour)
+Met Mason and Rosa on a Skype call to add and finalize details for the Feasibility Study.
