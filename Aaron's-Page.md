@@ -48,3 +48,6 @@ I watched all the tutorials provided by Spectrum and read the overview several t
 
 9/16/18 (1 hour)
 Met Mason and Rosa on a Skype call to add and finalize details for the Feasibility Study.
+
+9/17/18 (30 Min)
+Prepped with Mason and Rosa for the Feasibility presentation.
