@@ -1,4 +1,4 @@
-**Mason's Work Log**
+**Mason's Work Log**   
 
 8/29/2018 (30mins)
 
