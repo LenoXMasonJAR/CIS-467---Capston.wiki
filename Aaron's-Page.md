@@ -51,3 +51,9 @@ Met Mason and Rosa on a Skype call to add and finalize details for the Feasibili
 
 9/17/18 (30 Min)
 Prepped with Mason and Rosa for the Feasibility presentation.
+
+9/18/18 (80 Min)
+Watched Stanford iOS Dev. Lecture 4.
+
+9/18/18 (3 hours)
+Attended Weekly Spectrum with Rosa and Mason. The group asked questions in order to finish the Feasibility Study and Spectrum presented an iOS tutorial.
