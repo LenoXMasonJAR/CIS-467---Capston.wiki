@@ -57,3 +57,6 @@ Watched Stanford iOS Dev. Lecture 4.
 
 9/18/18 (3 hours)
 Attended Weekly Spectrum with Rosa and Mason. The group asked questions in order to finish the Feasibility Study and Spectrum presented an iOS tutorial.
+
+9/19/18 (80 Min)
+Watched Stanford Android Dev. Lecture 4.
