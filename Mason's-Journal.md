@@ -39,6 +39,10 @@ Had a skype call with my team members and worked on completing what we could of 
 9/18/2018 (2 hours)
 
 Meeting with Spectrum to go over Xcode crash course with group. We also talked about our code bases and Azure DevOps which will house all of our code, pipelines, and sprint information. We also got specifics to finish up our feasibility report.
+ 
+9/19/2018 (1.5 hours)
+
+Xcode tutorials on how to develop a messaging system within an app.
 
 
 
