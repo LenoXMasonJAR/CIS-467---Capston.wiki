@@ -1,6 +1,7 @@
 8/29/18 (30 Min)
 We had our initial virtual meeting with the Spectrum Team for introductions, initial questions and setup a in person meeting.
-
+Total for week 30 Min.
+--------------------------------------------------------------------------------------------------------------------------
 9/4/18 (60 Min)
 Met with the Spectrum Team and a stakeholder to discuss more details about the project and setup the development environment for the project. Are next meeting with the Spectrum Team will be on 9/10, at this meeting they will give us code examples to help us get the project started.
 
@@ -12,7 +13,10 @@ Watched Android Development Tutorials on YouTube.
 
 9/7/18 (140 Min)
 Watched Android Development Tutorials on YouTube.
+Total 6.5 Hours
+-------------------------------------------------------------------------------------------------------------------------
 
+-------------------------------------------------------------------------------------------------------------------------
 9/9/18 (60 Min)
 Watched Android Development Tutorials on YouTube.
 
@@ -45,7 +49,10 @@ Watched Stanford IOS Dev. Lecture 3.
 
 9/15/18 (4.5) Hours
 I watched all the tutorials provided by Spectrum and read the overview several times. I tried to organize all the material we had and tried to write a very rough draft for the Feasibility Study and form questions that we needed answered in order to complete it.
+Total: 19.5 Hours
+--------------------------------------------------------------------------------------------------------------------------
 
+--------------------------------------------------------------------------------------------------------------------------
 9/16/18 (1 hour)
 Met Mason and Rosa on a Skype call to add and finalize details for the Feasibility Study.
 
@@ -60,3 +67,5 @@ Attended Weekly Spectrum with Rosa and Mason. The group asked questions in order
 
 9/19/18 (80 Min)
 Watched Stanford Android Dev. Lecture 4.
+Running total: 7 hours
+--------------------------------------------------------------------------------------------------------------------------
