@@ -44,5 +44,8 @@ Meeting with Spectrum to go over Xcode crash course with group. We also talked a
 
 Xcode tutorials on how to develop a messaging system within an app.
 
+9/20/2018 (2 hours)
+
+Spectrum meeting to go over work completed. Also went over an hour of Xcode tutorials.
 
 
