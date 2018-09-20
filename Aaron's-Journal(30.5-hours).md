@@ -71,4 +71,7 @@ iOS.
 
 9/20/18 (40 Min)
 Watched 1 chat app tutorial video, learned how to create the interface for a login screen.
+
+9/20/18 (27 Min)
+Watch 2 chat app tutorial video, learned how to download/setup and use Firbase3 to authenticate users.
 Running total: 7 hours
