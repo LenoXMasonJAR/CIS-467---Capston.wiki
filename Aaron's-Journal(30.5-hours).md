@@ -70,5 +70,5 @@ Watched Stanford Android Dev. Lecture 4 and I found a potential tutorial series 
 iOS.
 
 9/20/18 (40 Min)
-Watched 1 chat app tutorial video.
+Watched 1 chat app tutorial video, learned how to create the interface for a login screen.
 Running total: 7 hours
