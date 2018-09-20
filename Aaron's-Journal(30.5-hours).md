@@ -66,6 +66,12 @@ Watched Stanford iOS Dev. Lecture 4.
 Attended Weekly Spectrum with Rosa and Mason. The group asked questions in order to finish the Feasibility Study and Spectrum presented an iOS tutorial.
 
 9/19/18 (80 Min)
-Watched Stanford Android Dev. Lecture 4.
+Watched Stanford Android Dev. Lecture 4 and I found a potential tutorial series on how to create a chat box app for
+iOS.
+
+9/20/18 (40 Min)
+Watched 1 chat app tutorial video.
+
+
 Running total: 7 hours
 --------------------------------------------------------------------------------------------------------------------------
