@@ -80,4 +80,4 @@ Watched 3 chat app tutorial video, learned how to toggle the login screen from a
 
 9/21/18 (1 hour)
 Watched ASP.NET MVC Udemy course.
-Running total: 9 hours
+Running total: 10 hours
