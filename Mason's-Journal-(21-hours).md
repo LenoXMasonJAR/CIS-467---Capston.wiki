@@ -48,4 +48,12 @@ Xcode tutorials on how to develop a messaging system within an app.
 
 Spectrum meeting to go over work completed. Also went over an hour of Xcode tutorials.
 
+9/21/2018 (2 hours)
+
+Spent time going over Android and Xcode tutorials.
+
+9/23/2018 (2 hours)
+
+Spent time creating a plan for the rest of the week and leading up until the presentation and also went over some Xcode tutorials on messaging.
+
 
