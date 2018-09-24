@@ -54,6 +54,10 @@ Spent time going over Android and Xcode tutorials.
 
 9/23/2018 (2 hours)
 
-Spent time creating a plan for the rest of the week and leading up until the presentation and also went over some Xcode tutorials on messaging.
+Spent time creating a plan for the rest of the week and leading up until the presentation for Sprint 1. Also went over some Xcode tutorials on messaging.
+
+9/24/2018 (1.5 hours)
+
+Spent time going over Android instant messaging video tutorials.
 
 
