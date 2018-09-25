@@ -87,3 +87,6 @@ Had a Skype call with Rosa and Mason to plan what we wanted to work for the comi
 
 9/25/18 (1 hour)
 Watched the Fifth Video of the Chat App Series, learned how to upload pictures to Firebase. Watched the Sixth Video of the Chat App Series learned, how to download pictures to Firebase.
+
+9/25/18 (3 hours)
+Attended a meeting with Spectrum, we reviewed some of the code that they were able to finally give us. they briefly went over how to us Azure with Git, and finalized the detail about we want to accomplish in Sprint 1. We next tried to create are first design of the flow of application and we plan to see Spectrum at their office hours to see what they think. Finally we all attempted to clone and open the Spectrum Code on our machines.
