@@ -81,3 +81,9 @@ Watched 3 chat app tutorial video, learned how to toggle the login screen from a
 9/21/18 (1 hour)
 Watched ASP.NET MVC Udemy course.
 Running total: 10 hours
+
+9/24/18 (30 Min)
+Had a Skype call with Rosa and Mason to plan what we wanted to work for the coming week.
+
+9/25/18 (1 hour)
+Watched the Fifth Video of the Chat App Series, learned how to upload pictures to Firebase. Watched the Sixth Video of the Chat App Series learned, how to download pictures to Firebase.
