@@ -60,4 +60,7 @@ Spent time creating a plan for the rest of the week and leading up until the pre
 
 Spent time going over the repositories that were finally shared with the team. Got familiar with the code and started to brainstorm ideas as to how we will be implementing our features
 
+9/25/18 (5 hours)
+
+Spent time having a meeting with Spectrum. After that we had finally received access to the repos on Azure DevOps and I cloned all the repositories and looked through the code in preparation to start implementing our features.
 
